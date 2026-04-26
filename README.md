@@ -32,7 +32,7 @@ docker build \
   --build-arg APP_USER=ivan \
   --build-arg APP_GROUP=ivanov \
   --build-arg REPO_NAME=yandex \
-  -t test 4
+  -t test .
 ```
 
 ## Запуск
